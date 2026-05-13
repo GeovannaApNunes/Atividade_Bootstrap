@@ -1,90 +1,330 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Floricultura</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
 
-<body>
-    <header class="topo">
-        <div class="container py-4">
-            <h1 class="m-0">Jardim Aurora</h1>
-            <p class="m-0">Flores que transformam momentos em memórias.</p>
-        </div>
-    </header>
-
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">
-                <img src="img/Jardim_Aurora-removebg-preview.png" alt="Buquê de flores com logo do Jardim Aurora"
-                    width="120" height="120">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="img/Jardim_Aurora-removebg-preview.png"
+            alt="Buquê de flores com logo do Jardim Aurora"
+            width="80"
+            height="80"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="produtos.html"
+                >Produtos</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contato.html">Contato</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Pesquisar"
+              aria-label="Search"
+            />
+            <button class="btn btn-color btn-outline-success" type="submit">
+              Pesquisar
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Produtos
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Flores</a></li>
-                            <li><a class="dropdown-item" href="#">Buquês</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contato</a>
-                    </li>
-                </ul>
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
-            </div>
+          </form>
         </div>
+      </div>
     </nav>
 
-    <main>
-        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="img/buque-1.png" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item">
-                    <img src="img/cesta-1.png" class="d-block w-100" alt="...">
-                </div>
-                <div class="carousel-item">
-                    <img src="img/flor-1.png" class="d-block w-100" alt="...">
-                </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
-                data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
-                data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
+    <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/hero1.png" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block text">
+            <h5>Flores que transformam momentos</h5>
+            <p>Buquês premium feitos à mão</p>
+          </div>
         </div>
-    </main>
+        <div class="carousel-item">
+          <img src="img/hero2.png" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block text">
+            <h5>Delicadeza em cada pétala</h5>
+            <p>Arranjos elegantes para cada ocasião</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/hero3.png" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block text">
+            <h5>Natureza que encanta</h5>
+            <p>Plantas e flores para sua casa</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div class="col-exclusiva">
+      <div class="text-ex">
+        <h5>Coleção exclusiva</h5>
+        <h3>Produtos em Destaque</h3>
+        <hr />
+        <p>Selecionados com carinho para encantar quem você ama</p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <div class="card">
+            <img src="img/p-rosas.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Rosas Vermelhas</h5>
+              <p class="card-text">
+                Buquê clássico de 12 rosas vermelhas frescas.
+              </p>
+              <p class="card-text">R$ 149,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card">
+            <img src="img/p-girassois.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Girassóis</h5>
+              <p class="card-text">
+                Buquê radiante para iluminar qualquer ambiente.
+              </p>
+              <p class="card-text">R$ 119,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card">
+            <img src="img/p-lirios.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Lírios</h5>
+              <p class="card-text">
+                Arranjo de lírios brancos com aroma marcante.
+              </p>
+              <p class="card-text">R$ 139,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card">
+            <img src="img/p-tulipas.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Tulipas</h5>
+              <p class="card-text">
+                Tulipas coloridas em arranjo delicado e moderno.
+              </p>
+              <p class="card-text">R$ 169,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card">
+            <img src="img/p-orquideas.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Orquídeas</h5>
+              <p class="card-text">
+                Orquídea phalaenopsis em vaso cerâmico premium.
+              </p>
+              <p class="card-text">R$ 199,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card">
+            <img src="img/p-romantico.png" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Buquê Romântico</h5>
+              <p class="card-text">
+                Mix de rosas rosa e vermelhas com eucalipto.
+              </p>
+              <p class="card-text">R$ 189,90</p>
+              <a href="#" class="btn btn-color btn-primary">COMPRE AQUI</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-fixo">
+      <i class="bi bi-whatsapp"></i>
+    </div>
+
+    <section class="ocasioes-sec">
+      <div class="ocasioes">
+        <div class="text-ex">
+          <h5>Para cada momento</h5>
+          <h3>Ocasiões Especiais</h3>
+          <hr />
+        </div>
+
+        <div class="grid-ocasioes">
+          <div class="card">
+            <div class="card-body">
+              <i class="bi bi-heart-fill icon-model"></i>
+              <h5>Dia das Mães</h5>
+              <p>Surpreenda quem mais ama com arranjos únicos.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <i class="bi bi-gem icon-model"></i>
+              <h5>Casamentos</h5>
+              <p>Buquês e decoração floral sofisticada.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <i class="bi bi-balloon-heart icon-model"></i>
+              <h5>Aniversários</h5>
+              <p>Comemore com cor, perfume e elegância.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <i class="bi bi-heart icon-model"></i>
+              <h5>Pedidos românticos</h5>
+              <p>Arranjos especiais para momentos inesquecíveis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sobre">
+      <div class="sobre-img">
+        <img src="img/sobre.png" alt="Flores delicadas" />
+      </div>
+
+      <div class="sobre-texto">
+        <h5>Nossa essência</h5>
+        <h3>Sobre a Encanto Floral</h3>
+
+        <blockquote>
+          <q>
+            Criamos arranjos florais para transformar momentos simples em
+            memórias inesquecíveis.
+          </q>
+        </blockquote>
+
+        <p>
+          Há mais de uma década selecionamos as flores mais belas e frescas para
+          compor arranjos exclusivos. Cada peça é feita à mão com cuidado e
+          sensibilidade.
+        </p>
+
+        <button type="button" class="btn btn-color">Conhecer Coleção</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Flores que transformam momentos em memórias. Delicadeza, natureza e
+        elegância em cada arranjo.
+      </p>
+      <div class="icons">
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-pinterest"></i>
+      </div>
+      <hr />
+      <p>&copy; 2026 Encanto Floral. Todos os direitos reservados.</p>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
-</body>
-
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
