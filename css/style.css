@@ -106,6 +106,7 @@ body {
   margin-top: 40px;
   border-radius: 8px;
 }
+
 .grid-ocasioes {
   display: grid;
   grid-template-columns: repeat(2, 300px);
